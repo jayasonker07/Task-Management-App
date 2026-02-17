@@ -68,13 +68,13 @@ docker-compose up -d --build
 
 ## Features
 
-- ✅ Simple and clean UI
-- ✅ Add new tasks with title and description
-- ✅ Mark tasks as complete
-- ✅ Delete tasks
-- ✅ Persistent database storage
-- ✅ REST API backend
-- ✅ Docker containerization
+- Simple and clean UI
+- Add new tasks with title and description
+- Mark tasks as complete
+- Delete tasks
+- Persistent database storage
+- REST API backend
+- Docker containerization
 
 ## Stopping the Application
 
